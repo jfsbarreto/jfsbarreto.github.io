@@ -34,7 +34,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
 .mono,.eyebrow,.nav-label,.section-index,.meta,.date,.tag,.project-type,.status{font-family:var(--mono)}
 .topbar{position:sticky;top:0;z-index:20;background:rgba(9,13,18,.84);backdrop-filter:blur(16px);border-bottom:1px solid rgba(32,44,57,.8)}
-.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+ .nav{justify-content:flex-end;height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{font-family:var(--mono);font-size:.9rem;font-weight:500;letter-spacing:-.04em;white-space:nowrap}
 .brand span{color:var(--accent)}
 .nav-links{display:flex;align-items:center;gap:26px}
@@ -48,8 +48,8 @@ h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.02;letter-spacing:-.075em;marg
 h1 .accent{color:var(--accent)}
 .hero-copy{font-size:clamp(1rem,1.6vw,1.15rem);color:#b1bdc9;max-width:690px;line-height:1.85;margin:0}
 .hero-copy strong{color:var(--text);font-weight:600}
-.hero-actions{display:flex;align-items:center;gap:10px;flex-wrap:nowrap;margin-top:32px}
-.button{display:inline-flex;align-items:center;gap:8px;padding:12px 14px;white-space:nowrap;border-radius:5px;border:1px solid var(--line);font-size:.82rem;font-weight:700;transition:transform .2s,border-color .2s,background .2s}
+.hero-actions{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin-top:32px}
+.button{display:inline-flex;align-items:center;gap:8px;padding:11px 12px;white-space:nowrap;border-radius:5px;border:1px solid var(--line);font-size:.82rem;font-weight:700;transition:transform .2s,border-color .2s,background .2s}
 .button:hover{transform:translateY(-2px);border-color:var(--accent)}
 .button.primary{background:var(--accent);border-color:var(--accent);color:#071117}
 .button.primary:hover{background:#8be6f5;color:#071117}
@@ -107,7 +107,7 @@ footer{padding:35px 0 42px;margin-top:48px;border-top:1px solid var(--line);disp
 footer a{color:var(--muted)}
 @media(max-width:760px){
  .container{width:min(100% - 36px,var(--max))}
- .nav{height:60px}.nav-links{gap:14px}.nav-links a:not(.nav-contact){display:none}
+  .nav{justify-content:flex-end;height:60px}.nav-links{gap:14px}.nav-links a:not(.nav-contact){display:none}
  .hero{grid-template-columns:1fr;gap:36px;padding:78px 0 60px;min-height:0}
  .hero-aside{border-left:0;border-top:1px solid var(--line);padding:20px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
  .aside-block{margin:0}.aside-status{grid-column:1/-1}
@@ -139,7 +139,6 @@ footer a{color:var(--muted)}
 <a href="#conteudo" class="skip-link" style="position:absolute;left:-9999px;top:auto">Pular para o conteúdo</a>
 <div class="topbar">
   <nav class="container nav" aria-label="Navegação principal">
-    <a class="brand" href="#inicio">jfs<span>.</span>barreto</a>
     <div class="nav-links">
       <a href="#sobre">Sobre</a>
       <a href="#experiencia">Experiência</a>
@@ -160,7 +159,7 @@ footer a{color:var(--muted)}
       <div class="hero-actions">
         <a class="button primary" href="https://wa.me/5511994418739" target="_blank" rel="noopener noreferrer">Telefone <span class="arrow">↗</span></a>
         <a class="button" href="mailto:jfsbarreto@gmail.com">E-mail <span class="arrow">↗</span></a>
-        <a class="button" href="https://drive.google.com/uc?export=download&id=1P3yjToPlL_hQESaRR0oOajxqCEydjSlE">Baixar currículo ATS (PDF) <span class="arrow">↓</span></a>
+        <a class="button" href="https://drive.google.com/uc?export=download&id=1P3yjToPlL_hQESaRR0oOajxqCEydjSlE">Baixar currículo (PDF) <span class="arrow">↓</span></a>
         <a class="button" href="https://www.linkedin.com/in/jfsbarreto" target="_blank" rel="noopener noreferrer">LinkedIn <span class="arrow">↗</span></a>
         <a class="button" href="https://github.com/jfsbarreto" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">↗</span></a>
       </div>
@@ -257,7 +256,7 @@ footer a{color:var(--muted)}
 
   <section class="contact-panel" id="contato">
     <div><div class="eyebrow" style="margin-bottom:15px">CONTATO</div><h2>Tem um problema interessante<br>para resolver?</h2><p>Vamos conversar sobre produto, processos e tecnologia.</p></div>
-    <div class="hero-actions" style="margin-top:0"><a class="button primary" href="https://wa.me/5511994418739" target="_blank" rel="noopener noreferrer">WhatsApp <span class="arrow">↗</span></a><a class="button" href="mailto:jfsbarreto@gmail.com">E-mail <span class="arrow">↗</span></a><a class="button" href="https://drive.google.com/uc?export=download&id=1P3yjToPlL_hQESaRR0oOajxqCEydjSlE">Baixar currículo ATS (PDF) <span class="arrow">↓</span></a></div>
+    <div class="hero-actions" style="margin-top:0"><a class="button primary" href="https://wa.me/5511994418739" target="_blank" rel="noopener noreferrer">WhatsApp <span class="arrow">↗</span></a><a class="button" href="mailto:jfsbarreto@gmail.com">E-mail <span class="arrow">↗</span></a><a class="button" href="https://drive.google.com/uc?export=download&id=1P3yjToPlL_hQESaRR0oOajxqCEydjSlE">Baixar currículo (PDF) <span class="arrow">↓</span></a></div>
   </section>
   <footer><span>© <span id="year">2026</span> João Felipe Soares Barreto</span><span>Mogi das Cruzes, SP · Brasil</span><span><a href="https://github.com/jfsbarreto" target="_blank" rel="noopener noreferrer">GitHub ↗</a> · <a href="https://www.linkedin.com/in/jfsbarreto" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></footer>
 </main>
