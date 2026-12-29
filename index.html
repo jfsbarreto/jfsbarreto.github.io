@@ -107,13 +107,14 @@ footer{padding:35px 0 42px;margin-top:48px;border-top:1px solid var(--line);disp
 footer a{color:var(--muted)}
 @media(max-width:1400px){
  .hero{grid-template-columns:1fr;gap:36px;min-height:0}
- .hero-aside{border-left:0;border-top:1px solid var(--line);padding:20px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+ .hero-aside{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+ .hero-aside .aside-block{margin:0}
 }
 @media(max-width:760px){
  .container{width:min(100% - 36px,var(--max))}
   .nav{justify-content:flex-end;height:60px}.nav-links{gap:14px}.nav-links a:not(.nav-contact){display:none}
  .hero{grid-template-columns:1fr;gap:36px;padding:78px 0 60px;min-height:0}
- .hero-aside{border-left:0;border-top:1px solid var(--line);padding:20px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+ .hero-aside{grid-template-columns:1fr;gap:18px}
  .aside-block{margin:0}.aside-status{grid-column:1/-1}
  .metric{padding:0 14px}.metric strong{font-size:1.35rem}.metric span{font-size:.58rem}
  section.content-section{padding-top:66px}
@@ -170,7 +171,6 @@ footer a{color:var(--muted)}
       </div>
     </div>
     <aside class="hero-aside" aria-label="Informações profissionais">
-      <div class="aside-status"><span class="status">Atuação profissional</span></div>
       <div class="aside-block"><div class="aside-label">Base</div><div class="aside-value">Mogi das Cruzes, SP<small>Brasil · Trabalho remoto</small></div></div>
       <div class="aside-block"><div class="aside-label">Atuação</div><div class="aside-value">Product Owner<small>Processos, automação e integrações</small></div></div>
       <div class="aside-block"><div class="aside-label">Contato</div><div class="aside-value"><a href="mailto:jfsbarreto@gmail.com">jfsbarreto@gmail.com</a></div></div>
